@@ -1,6 +1,12 @@
 # RS6x_7x mmWave SDK
 
-<table><tr><td><img src="https://img.shields.io/github/v/release/possumic/RS6x_7x_mmWave_sdk?style=flat-square&amp;label=SDK" alt="SDK" data-type="Image"></td><td><img src="https://img.shields.io/badge/platform-RS6x%20%7C%20RS7x-lightgrey?style=flat-square" alt="platform" data-type="Image"></td><td><img src="https://img.shields.io/badge/docs-English%20%7C%20%E4%B8%AD%E6%96%87-orange?style=flat-square" alt="docs" data-type="Image"></td></tr></table>
+![SDK](https://img.shields.io/github/v/release/possumic/RS6x_7x_mmWave_sdk?style=flat-square\&label=SDK)
+
+![platform](https://img.shields.io/badge/platform-RS6x%20%7C%20RS7x-lightgrey?style=flat-square)
+
+
+
+![docs](https://img.shields.io/badge/docs-English%20%7C%20%E4%B8%AD%E6%96%87-orange?style=flat-square)
 
 <a id="english"></a>
 
@@ -77,7 +83,11 @@ Start from `psdf_sdk/project/`; pre-built images follow `<application>_<module>_
 
 ## <a id="partner-resources-en"></a>Partner resources
 
-Production test guides and production test tools remain NDA-restricted. This public repository contains only `.md` placeholders at the paths below; request access through the official business channel: **<sales@possumic.com>** or <https://www.possumic.com/en/contact#ct15> (include company, target chip/module, project background and NDA status). Radome design guides and mechanical clearance models are included in the public SDK.
+Production test guides and production test tools are NDA-restricted and are not distributed in this public repository or in public Releases (radome design guides and mechanical clearance models are included in the public SDK). NDA-signed customers and partners may request access through the official business channel:
+
+Business email: <sales@possumic.com>  
+  
+Contact form: <https://www.possumic.com/en/contact#ct15>
 
 ### NDA-restricted files
 
@@ -107,15 +117,19 @@ Projects under `psdf_sdk/project` require **C-Sky Development Kit (CDK) V2.24.11
 
 ## 中文
 
-<table><tr><td><img src="https://img.shields.io/github/v/release/possumic/RS6x_7x_mmWave_sdk?style=flat-square&amp;label=SDK" alt="SDK" data-type="Image"></td><td><img src="https://img.shields.io/badge/platform-RS6x%20%7C%20RS7x-lightgrey?style=flat-square" alt="platform" data-type="Image"></td><td><img src="https://img.shields.io/badge/docs-%E4%B8%AD%E6%96%87%20%7C%20English-orange?style=flat-square" alt="docs" data-type="Image"></td></tr></table>
+![SDK](https://img.shields.io/github/v/release/possumic/RS6x_7x_mmWave_sdk?style=flat-square\&label=SDK)
+
+![platform](https://img.shields.io/badge/platform-RS6x%20%7C%20RS7x-lightgrey?style=flat-square)
+
+![docs](https://img.shields.io/badge/docs-%E4%B8%AD%E6%96%87%20%7C%20English-orange?style=flat-square)
 
 > Language: [English](#english) · **中文**
 
 正和微芯（Possumic）官方毫米波雷达 SDK：面向 RS6x / RS7x 系列芯片，提供文档、上位机工具、固件镜像和清晰的发版流程。
 
-| 快速开始                                                                                                | 参考资源                                                                                      |
-| --------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
-| **[当前版本](#zh-latest-release)** · **[快速上手](#zh-get-started)** · **[AI Possumate](#ai-possumate-cn)** | [包结构](#zh-sdk-layout) · [商务会员文件](#zh-partner-resources) · [CDK 开发环境](#zh-cdk-environment) |
+| 快速开始                                                                                                | 参考资源                                                                                    |
+| --------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| **[当前版本](#zh-latest-release)** · **[快速上手](#zh-get-started)** · **[AI Possumate](#ai-possumate-cn)** | [包结构](#zh-sdk-layout) · [受限资料](#zh-partner-resources) · [CDK 开发环境](#zh-cdk-environment) |
 
 ### <a id="zh-latest-release"></a>当前版本
 
@@ -183,9 +197,12 @@ RS6x_7x_mmWave_sdk_V2.1.3/
 
 <a id="zh-partner-resources"></a>
 
-### 商务会员文件（Partner Resources）
+### 受限资料（Partner Resources）
 
-量产测试指南和产测工具属于 NDA 受控资料，本公开仓库仅在对应路径提供 `.md` 占位页；真实文件请通过官方商务渠道申请：**sales@possumic.com** / 官网联系表单 <https://www.possumic.com/en/contact#ct15>（请注明公司、目标芯片/模组、项目背景与 NDA 情况）。天线罩设计指南与结构 Clearance 模型已随公开 SDK 提供。
+量产测试指南和产测工具属于 NDA 受控资料，不在公开仓库或公开 Release 中提供下载（天线罩设计指南与结构 clearance 模型已随公开 SDK 包提供）。已签署 NDA 的客户/合作伙伴请通过官方商务渠道申请访问权限：
+
+商务邮箱：sales@possumic.com<br>
+官网表单：<https://www.possumic.com/en/contact#ct15>
 
 #### NDA 受控文件
 
