@@ -26,7 +26,6 @@ Official Possumic mmWave radar SDK for RS6x / RS7x SoCs — documentation, host 
 | Internal ID  | `V2.1.3_R0.0_M0.0.0.0`                                                                                                                   |
 | Released     | 2026-11-26                                                                                                                               |
 | Full package | [`RS6x_7x_mmWave_sdk_V2.1.3.zip`](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest/download/RS6x_7x_mmWave_sdk_V2.1.3.zip) |
-| SHA-256      | `acc38a7f3a1d020565766fe50094763db1f9421401010ebcf7f8004150b8720e`                                                                       |
 
 > The full archive is distributed as a GitHub Release asset (embedded Python, desktop tools and firmware images). Git clones stay small, published tags are immutable, and older Releases are kept.
 
@@ -54,30 +53,51 @@ Full changes, tool updates and known issues: [Release\_Notes.md](Release_Notes.m
 
 ```text
 RS6x_7x_mmWave_sdk_V2.1.3/
-├── Hardware_Kit/01_Document/{CN,EN}/     # Datasheets, hardware & PCB guides
+├── Hardware_Kit/
+│   └── 01_Document/
+│       ├── CN/                      # Chinese hardware documents
+│       └── EN/                      # English hardware documents
 ├── Software_Kit/
-│   ├── 01_Document/{CN,EN}/              # Quick start, SDK / HIF / tool manuals
-│   ├── 02_SDK/psdf_sdk/                  # Source, projects, platform, ai_possumate
-│   ├── 03_Tool/                          # Debug, analysis, flashing, drivers, host samples
-│   └── 04_Image/                         # Pre-built firmware images
-├── Readme.md
-└── Release_Notes.md
+│   ├── 01_Document/
+│   │   ├── CN/                      # Chinese SDK / algorithm / tool guides
+│   │   └── EN/                      # English SDK / algorithm / tool guides
+│   ├── 02_SDK/
+│   │   └── psdf_sdk/
+│   │       ├── project/             # Examples and projects
+│   │       ├── platform/            # Platform and chip-specific code
+│   │       ├── kernel/              # Kernel-related code
+│   │       ├── libs/                # Libraries
+│   │       ├── subsys/              # Subsystems
+│   │       ├── ai_possumate/        # AI Possumate toolchain
+│   │       └── tools/               # Embedded Python environment and scripts
+│   ├── 03_Tool/
+│   │   ├── BurnTool/                # Flashing tool
+│   │   ├── DownloadLib/             # Download library
+│   │   ├── RadarDebugTool/          # Radar debugging and parameter configuration
+│   │   ├── RadarAnalysisTool/       # Point cloud and target data analysis
+│   │   ├── HifMsgDataCollectionLib/ # HIF data collection library
+│   │   ├── HostSample/              # MCU / Linux host examples
+│   │   └── USB Serial Driver/       # USB serial drivers
+│   └── 04_Image/                    # Pre-built firmware images
+└── Release_Notes.md                # Original official release notes
 ```
 
 Start from `psdf_sdk/project/`; pre-built images follow `<application>_<module>_<version_id>.img` (e.g. `ObstacleAvoidance_mrs6241_p2840_hs.img`). Some Chinese file names use GBK encoding — re-extract with 7-Zip if garbled.
 
 ## <a id="partner-resources-en"></a>Partner resources
 
-Production test guides and production test tools are **NDA-restricted** and not distributed publicly. Radome design guides and mechanical clearance models are now included in the public SDK.
+Production test guides and production test tools remain NDA-restricted. This public repository contains only `.md` placeholders at the paths below; request access through the official business channel: **<sales@possumic.com>** or <https://www.possumic.com/en/contact#ct15> (include company, target chip/module, project background and NDA status). Radome design guides and mechanical clearance models are included in the public SDK.
 
-| Restricted file (real name)                                                              | Public placeholder                                                                                       |
-| ---------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
-| `Hardware_Kit/01_Document/CN/RS6xxx_量产测试_指导手册_V2.8.pdf`                                  | [Placeholder](Hardware_Kit/01_Document/CN/RS6xxx_量产测试_指导手册_V2.8.pdf.md)                                  |
-| `Hardware_Kit/01_Document/EN/RS6xxx_Production_Testing_Guide_V2.8_20260924.pdf`          | [Placeholder](Hardware_Kit/01_Document/EN/RS6xxx_Production_Testing_Guide_V2.8_20260924.pdf.md)          |
-| `Software_Kit/03_Tool/ProductTestingAnalysisTool/FactoryTestdemo_v1.0.7z`                | [Placeholder](Software_Kit/03_Tool/ProductTestingAnalysisTool/FactoryTestdemo_v1.0.7z.md)                |
-| `Software_Kit/03_Tool/ProductTestingAnalysisTool/ProductTestingAnalysisTool_V1.0.1.2.7z` | [Placeholder](Software_Kit/03_Tool/ProductTestingAnalysisTool/ProductTestingAnalysisTool_V1.0.1.2.7z.md) |
+### NDA-restricted files
 
-NDA partners may request access via **<sales@possumic.com>** or <https://www.possumic.com/en/contact#ct15> (include company, target chip/module, project background and NDA status). Do not post NDAs, contracts or private resources in public Issues, PRs or third-party services.
+| # | Restricted file (real name)                                                              | Public placeholder                                                                                       | Description                   |
+| - | ---------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------- |
+| 1 | `Hardware_Kit/01_Document/CN/RS6xxx_量产测试_指导手册_V2.8.pdf`                                  | [Placeholder](Hardware_Kit/01_Document/CN/RS6xxx_量产测试_指导手册_V2.8.pdf.md)                                  | Production testing guide (CN) |
+| 2 | `Hardware_Kit/01_Document/EN/RS6xxx_Production_Testing_Guide_V2.8_20260924.pdf`          | [Placeholder](Hardware_Kit/01_Document/EN/RS6xxx_Production_Testing_Guide_V2.8_20260924.pdf.md)          | Production testing guide (EN) |
+| 3 | `Software_Kit/03_Tool/ProductTestingAnalysisTool/FactoryTestdemo_v1.0.7z`                | [Placeholder](Software_Kit/03_Tool/ProductTestingAnalysisTool/FactoryTestdemo_v1.0.7z.md)                | Factory test demo tool        |
+| 4 | `Software_Kit/03_Tool/ProductTestingAnalysisTool/ProductTestingAnalysisTool_V1.0.1.2.7z` | [Placeholder](Software_Kit/03_Tool/ProductTestingAnalysisTool/ProductTestingAnalysisTool_V1.0.1.2.7z.md) | Production test analysis tool |
+
+> These four files are NDA-restricted. Names are listed only to describe the package contents; the real files are available on request through the business channel. Do not post NDAs, contracts or private resources in public Issues, PRs or third-party services.
 
 ## <a id="cdk-environment-en"></a>CDK environment
 
@@ -106,19 +126,18 @@ Projects under `psdf_sdk/project` require **C-Sky Development Kit (CDK) V2.24.11
 
 正和微芯（Possumic）官方毫米波雷达 SDK：面向 RS6x / RS7x 系列芯片，提供文档、上位机工具、固件镜像和清晰的发版流程。
 
-| 快速开始                                                                                                | 参考资源                                                                                                                  |
-| --------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
-| **[当前版本](#zh-latest-release)** · **[快速上手](#zh-get-started)** · **[AI Possumate](#ai-possumate-cn)** | [版本说明](#zh-release-notes) · [包结构](#zh-sdk-layout) · [商务会员文件](#zh-partner-resources) · [CDK 开发环境](#zh-cdk-environment) |
+| 快速开始                                                                                                | 参考资源                                                                                      |
+| --------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
+| **[当前版本](#zh-latest-release)** · **[快速上手](#zh-get-started)** · **[AI Possumate](#ai-possumate-cn)** | [包结构](#zh-sdk-layout) · [商务会员文件](#zh-partner-resources) · [CDK 开发环境](#zh-cdk-environment) |
 
 ### <a id="zh-latest-release"></a>当前版本
 
-| 项目      | 内容                                                                                                                                       |
-| ------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| SDK 版本  | **V2.1.3**                                                                                                                               |
-| 内部版本标识  | `V2.1.3_R0.0_M0.0.0.0`                                                                                                                   |
-| 发布日期    | 2026-11-26                                                                                                                               |
-| 完整发布包   | [`RS6x_7x_mmWave_sdk_V2.1.3.zip`](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest/download/RS6x_7x_mmWave_sdk_V2.1.3.zip) |
-| SHA-256 | `acc38a7f3a1d020565766fe50094763db1f9421401010ebcf7f8004150b8720e`                                                                       |
+| 项目     | 内容                                                                                                                                       |
+| ------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| SDK 版本 | **V2.1.3**                                                                                                                               |
+| 内部版本标识 | `V2.1.3_R0.0_M0.0.0.0`                                                                                                                   |
+| 发布日期   | 2026-11-26                                                                                                                               |
+| 完整发布包  | [`RS6x_7x_mmWave_sdk_V2.1.3.zip`](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest/download/RS6x_7x_mmWave_sdk_V2.1.3.zip) |
 
 > 完整发布包含嵌入式 Python 环境、上位机工具和固件镜像，因此通过 GitHub Release 发布。Git clone 保持轻量，已发布标签不再改动，旧版本 Release 持续保留。
 
@@ -136,47 +155,60 @@ Projects under `psdf_sdk/project` require **C-Sky Development Kit (CDK) V2.24.11
 
 - [英文手册](Software_Kit/02_SDK/psdf_sdk/ai_possumate/README_EN.md) · [中文手册](Software_Kit/02_SDK/psdf_sdk/ai_possumate/README_CN.md) · [工具发布说明](Software_Kit/02_SDK/psdf_sdk/ai_possumate/ReleaseNote_CN.md)
 
-### <a id="zh-release-notes"></a>版本说明
+<a id="zh-sdk-layout"></a>
 
-V2.1.3 新增 AI Possumate 工具、CAN / GPADC 驱动、OTA、IO-Wake-up、HIF 扩展头及 RS624x / RS7241 的 ObstacleAvoidance 示例；雷达启动校正时间优化至 100 ms 以内。
 
-完整变更、工具更新与已知问题见 [Release\_Notes.md](Release_Notes.md#中文说明)。文中出现的受限资料名称仅用于说明版本变更。
-
-### <a id="zh-sdk-layout"></a>包结构
+### 包结构
 
 ```text
 RS6x_7x_mmWave_sdk_V2.1.3/
-├── Hardware_Kit/01_Document/{CN,EN}/     # 芯片手册、硬件与 PCB 设计指南
+├── Hardware_Kit/
+│   └── 01_Document/
+│       ├── CN/                      # 中文硬件文档
+│       └── EN/                      # 英文硬件文档
 ├── Software_Kit/
-│   ├── 01_Document/{CN,EN}/              # 快速入门、SDK / HIF / 工具手册
-│   ├── 02_SDK/psdf_sdk/                  # 源码、示例工程、平台代码、ai_possumate
-│   ├── 03_Tool/                          # 调试、分析、烧录、驱动、主机示例
-│   └── 04_Image/                         # 预编译固件镜像
-├── Readme.md
-└── Release_Notes.md
+│   ├── 01_Document/
+│   │   ├── CN/                      # 中文 SDK / 算法 / 工具文档
+│   │   └── EN/                      # 英文 SDK / 算法 / 工具文档
+│   ├── 02_SDK/
+│   │   └── psdf_sdk/
+│   │       ├── project/             # 示例与工程
+│   │       ├── platform/            # 平台与芯片相关代码
+│   │       ├── kernel/              # 内核相关代码
+│   │       ├── libs/                # 库文件
+│   │       ├── subsys/              # 子系统
+│   │       ├── ai_possumate/        # AI Possumate 工具链
+│   │       └── tools/               # 嵌入式 Python 环境与脚本
+│   ├── 03_Tool/
+│   │   ├── BurnTool/                # 烧录工具
+│   │   ├── DownloadLib/             # 下载库
+│   │   ├── RadarDebugTool/          # 雷达调试与参数配置
+│   │   ├── RadarAnalysisTool/       # 点云与目标数据分析
+│   │   ├── HifMsgDataCollectionLib/ # HIF 数据采集库
+│   │   ├── HostSample/              # MCU / Linux 主机示例
+│   │   └── USB Serial Driver/       # USB 串口驱动
+│   └── 04_Image/                    # 预编译固件镜像
+└── Release_Notes.md                # 官方原始版本说明
 ```
 
 开发从 `psdf_sdk/project/` 开始；预编译镜像命名为 `<应用>_<模组>_<版本>.img`，如 `ObstacleAvoidance_mrs6241_p2840_hs.img`。包内部分中文文件名使用 GBK 编码，乱码时用 7-Zip 重新解压。
 
-<a id="zh-partner-resources"></a>
+### <a id="zh-partner-resources"></a>商务会员文件（Partner Resources）
 
+量产测试指南和产测工具属于 NDA 受控资料，本公开仓库仅在对应路径提供 `.md` 占位页；真实文件请通过官方商务渠道申请：**<sales@possumic.com>** / 官网联系表单 <https://www.possumic.com/en/contact#ct15>（请注明公司、目标芯片/模组、项目背景与 NDA 情况）。天线罩设计指南与结构 Clearance 模型已随公开 SDK 提供。
 
-### 商务会员文件（Partner Resources）
+#### NDA 受控文件
 
-量产测试指南和产测工具属于 NDA 受控资料，**不在公开仓库或公开 Release 中提供下载**（天线罩设计指南与结构 Clearance 模型已随公开 SDK 包提供）。
+| # | 受限文件（真实文件名）                                                                              | 公开占位页                                                                                            | 说明           |
+| - | ---------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ | ------------ |
+| 1 | `Hardware_Kit/01_Document/CN/RS6xxx_量产测试_指导手册_V2.8.pdf`                                  | [占位页](Hardware_Kit/01_Document/CN/RS6xxx_量产测试_指导手册_V2.8.pdf.md)                                  | 量产测试指导手册（中文） |
+| 2 | `Hardware_Kit/01_Document/EN/RS6xxx_Production_Testing_Guide_V2.8_20260924.pdf`          | [占位页](Hardware_Kit/01_Document/EN/RS6xxx_Production_Testing_Guide_V2.8_20260924.pdf.md)          | 量产测试指导手册（英文） |
+| 3 | `Software_Kit/03_Tool/ProductTestingAnalysisTool/FactoryTestdemo_v1.0.7z`                | [占位页](Software_Kit/03_Tool/ProductTestingAnalysisTool/FactoryTestdemo_v1.0.7z.md)                | 产测 Demo 工具   |
+| 4 | `Software_Kit/03_Tool/ProductTestingAnalysisTool/ProductTestingAnalysisTool_V1.0.1.2.7z` | [占位页](Software_Kit/03_Tool/ProductTestingAnalysisTool/ProductTestingAnalysisTool_V1.0.1.2.7z.md) | 产测分析工具       |
 
-| 受限文件（真实文件名） | 公开占位页 |
-| --- | --- |
-| `Hardware_Kit/01_Document/CN/RS6xxx_量产测试_指导手册_V2.8.pdf` | [占位页](Hardware_Kit/01_Document/CN/RS6xxx_量产测试_指导手册_V2.8.pdf.md) |
-| `Hardware_Kit/01_Document/EN/RS6xxx_Production_Testing_Guide_V2.8_20260924.pdf` | [占位页](Hardware_Kit/01_Document/EN/RS6xxx_Production_Testing_Guide_V2.8_20260924.pdf.md) |
-| `Software_Kit/03_Tool/ProductTestingAnalysisTool/FactoryTestdemo_v1.0.7z` | [占位页](Software_Kit/03_Tool/ProductTestingAnalysisTool/FactoryTestdemo_v1.0.7z.md) |
-| `Software_Kit/03_Tool/ProductTestingAnalysisTool/ProductTestingAnalysisTool_V1.0.1.2.7z` | [占位页](Software_Kit/03_Tool/ProductTestingAnalysisTool/ProductTestingAnalysisTool_V1.0.1.2.7z.md) |
+> 以上四个文件为 NDA 受控资料，文件名仅用于说明包内内容；真实文件请通过商务渠道申请。请勿在公开 Issue、PR 或第三方服务中发布 NDA、合同或私有资料。
 
-已签署 NDA 的客户/合作伙伴请通过官方商务渠道申请：**sales@possumic.com** / 官网表单 <https://www.possumic.com/en/contact#ct15>（请注明公司、目标芯片/模组、项目背景与 NDA 情况）。请勿在公开 Issue、PR 或第三方服务中发布 NDA、合同或私有资料。
-
-<a id="zh-cdk-environment"></a>
-
-### CDK 开发环境
+### <a id="zh-cdk-environment"></a>CDK 开发环境
 
 `psdf_sdk/project` 下的工程需要 **C-Sky Development Kit（CDK）V2.24.11**（Windows，约 1.58 GB，`cdk-windows-V2.24.11-20250612-1933.zip`）。CDK 为 C-Sky 提供的第三方 IDE，不随 SDK 源码包分发，也不纳入 Git。
 
